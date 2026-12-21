@@ -26,6 +26,6 @@ jobs:
       - name: Find and report outdated dependencies
         run: composer outdated --strict --direct
 
-      - uses: stefanzweifel/git-auto-commit-action@v4
+      - uses: stefanzweifel/git-auto-commit-action@v7
         with:
           file_pattern: composer.lock
